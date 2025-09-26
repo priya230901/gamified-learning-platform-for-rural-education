@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEMpire</title>
+    <link rel="icon" type="image/svg+xml" href="img/p1.png">
+    <script type="module" crossorigin="" src="src/public/sw.js"></script>
+    <link rel="stylesheet" crossorigin="" href="src/index.css">
+  </head>
+  <body style="margin: 0; font-family: sans-serif;">
+
+    <div id="root"><div class="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-blue-900 dark:to-purple-900">
+      <header class="bg-white dark:bg-gray-800 shadow-sm border-b-2 border-blue-200 dark:border-gray-600"><div class="max-w-7xl mx-auto px-4 py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <h1 class="text-xl md:text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Play2Learn</h1>
+          </div>
+          
+            </div>
+          </div>
+        </header>
+        <div class="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-blue-900 dark:to-purple-900 flex items-center justify-center p-4">
+          <div class="max-w-4xl w-full">
+            <div class="text-center mb-12">
+              <div class="w-20 h-20 bg-gradient-to-r from  rounded-2xl flex items-center justify-center mx-auto mb-6">
+            </div>
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mb-2">Welcome to Play2Learn</h1>
+            <p class="text-xl text-gray-600">Play-Powered Education for Rural Classrooms</p></div>
+            <div class="mb-8">
+              <h2 class="text-2xl font-bold text-center text-gray-800 mb-8">Select Your Role</h2>
+              <div class="grid md:grid-cols-3 gap-6">
+                <div data-slot="card" class="text-card-foreground flex flex-col gap-6 rounded-xl cursor-pointer transition-all duration-300 hover:shadow-xl hover:scale-105 bg-blue-50 border-blue-200 border-2">
+                  <div data-slot="card-content" class="[&amp;:last-child]:pb-6 p-8 text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap w-8 h-8 text-white">
+                        <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+                        <path d="M22 10v6"></path>
+                        <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                      </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Student</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Learn through interactive games and adventures</p>
+                    <button data-slot="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3 mt-4 bg-gradient-to-r from-blue-500 to-cyan-500 text-white hover:opacity-90">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus w-4 h-4 mr-2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <line x1="19" x2="19" y1="8" y2="14"></line>
+                        <line x1="22" x2="16" y1="11" y2="11"></line></svg>Select Your Role</button>
+                      </div>
+                    </div>
+                    <div data-slot="card" class="text-card-foreground flex flex-col gap-6 rounded-xl cursor-pointer transition-all duration-300 hover:shadow-xl hover:scale-105 bg-purple-50 border-purple-200 border-2">
+                      <div data-slot="card-content" class="[&amp;:last-child]:pb-6 p-8 text-center">
+                        <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user w-8 h-8 text-white">
+                            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                          </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Teacher</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Create and manage educational content</p>
+                        <button data-slot="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3 mt-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white hover:opacity-90">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus w-4 h-4 mr-2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+                          </path>
+                          <circle cx="9" cy="7" r="4"></circle>
+                          <line x1="19" x2="19" y1="8" y2="14"></line>
+                          <line x1="22" x2="16" y1="11" y2="11"></line>
+                        </svg>Select Your Role</button>
+                      </div>
+                    </div>
+                    <div data-slot="card" class="text-card-foreground flex flex-col gap-6 rounded-xl cursor-pointer transition-all duration-300 hover:shadow-xl hover:scale-105 bg-orange-50 border-orange-200 border-2">
+                      <div data-slot="card-content" class="[&amp;:last-child]:pb-6 p-8 text-center">
+                        <div class="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield w-8 h-8 text-white">
+                            <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                          </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Administrator</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Oversee the platform and user management</p>
+                        <button data-slot="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-primary/90 h-9 px-4 py-2 has-[&gt;svg]:px-3 mt-4 bg-gradient-to-r from-orange-500 to-red-500 text-white hover:opacity-90">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-plus w-4 h-4 mr-2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2">
+                            </path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <line x1="19" x2="19" y1="8" y2="14"></line>
+                            <line x1="22" x2="16" y1="11" y2="11"></line>
+                          </svg>Select Your Role</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div data-slot="card" class="text-card-foreground flex flex-col gap-6 rounded-xl bg-gradient-to-r from-green-50 to-emerald-50 border-2 border-green-200">
+                    <div data-slot="card-content" class="[&amp;:last-child]:pb-6 p-6">
+                      <div class="flex items-center gap-3 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles w-6 h-6 text-green-600">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                          <path d="M20 3v4"></path>
+                          <path d="M22 5h-4"></path><path d="M4 17v2">
+                          </path>
+                          <path d="M5 18H3"></path>
+                        </svg>
+                        <h3 class="font-bold text-green-800">Demo Credentials</h3>
+                      </div>
+                      <div class="grid md:grid-cols-3 gap-4 text-sm">
+                        <span data-slot="badge" class="inline-flex items-center rounded-md border px-2 text-xs font-medium w-fit whitespace-nowrap shrink-0 [&amp;&gt;svg]:size-3 gap-1 [&amp;&gt;svg]:pointer-events-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive transition-[color,box-shadow] overflow-hidden border-transparent [a&amp;]:hover:bg-primary/90 bg-blue-100 text-blue-800 justify-center py-2">Student: student / demo123
+                        </span>
+                        <span data-slot="badge" class="inline-flex items-center rounded-md border px-2 text-xs font-medium w-fit whitespace-nowrap shrink-0 [&amp;&gt;svg]:size-3 gap-1 [&amp;&gt;svg]:pointer-events-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive transition-[color,box-shadow] overflow-hidden border-transparent [a&amp;]:hover:bg-primary/90 bg-purple-100 text-purple-800 justify-center py-2">Teacher: teacher / demo123</span>
+                        <span data-slot="badge" class="inline-flex items-center rounded-md border px-2 text-xs font-medium w-fit whitespace-nowrap shrink-0 [&amp;&gt;svg]:size-3 gap-1 [&amp;&gt;svg]:pointer-events-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive transition-[color,box-shadow] overflow-hidden border-transparent [a&amp;]:hover:bg-primary/90 bg-orange-100 text-orange-800 justify-center py-2">Administrator: admin / demo123</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+    <footer style="
+        text-align: center;
+        padding: 15px 0;
+        font-size: 15px;
+        color: #fff;
+        background: linear-gradient(90deg, #007acc, #00c6ff);
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+      ">
+      Made by STEMpire 
+      
+    </footer>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
